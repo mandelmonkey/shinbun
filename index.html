@@ -4,56 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>しんぶん — Japanese Reading Practice</title>
-  <style>
-    :root { --bg: #fdf6e3; --text: #2c2c2c; --accent: #8b1a1a; --muted: #888; --border: #e0d6c0; --card-bg: #fff9ee; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: var(--bg); color: var(--text); font-family: 'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',Georgia,serif; padding: 0 0 60px; }
-    header { background: var(--accent); color: white; text-align: center; padding: 36px 20px 28px; }
-    .site-name { font-size: 2.2rem; letter-spacing: 0.25em; margin-bottom: 4px; }
-    .site-name-en { font-size: 0.85rem; letter-spacing: 0.15em; opacity: 0.8; text-transform: uppercase; }
-    .tagline { font-size: 0.82rem; opacity: 0.75; margin-top: 8px; font-style: italic; }
-    .content { max-width: 640px; margin: 0 auto; padding: 32px 20px 0; }
-    .section-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--muted); margin-bottom: 12px; margin-top: 36px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
-    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 14px; overflow: hidden; text-decoration: none; display: block; }
-    .card:active { opacity: 0.85; }
-    .card-inner { display: flex; align-items: center; padding: 16px 18px; gap: 16px; }
-    .card-icon { font-size: 2rem; flex-shrink: 0; width: 48px; text-align: center; }
-    .card-text { flex: 1; }
-    .card-title { font-size: 1.05rem; color: var(--text); font-weight: bold; margin-bottom: 3px; }
-    .card-sub { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
-    .card-arrow { font-size: 1rem; color: var(--border); flex-shrink: 0; }
-    .card.today { border-color: var(--accent); border-width: 2px; }
-    .card.today .card-title { color: var(--accent); }
-    .today-badge { display: inline-block; background: var(--accent); color: white; font-size: 0.7rem; padding: 1px 7px; border-radius: 8px; margin-left: 8px; vertical-align: middle; }
-    .card.karamazov { border-color: #c0a882; }
-    .card.karamazov .card-title { color: #5a3a1a; }
-    .card.sailor { border-color: #5a8a9a; }
-    .card.sailor .card-title { color: #16425b; }
-    .card.music { border-color: #4a7fa5; }
-    .card.music .card-title { color: #1a3a5a; }
-    footer { text-align: center; margin-top: 48px; font-size: 0.75rem; color: var(--muted); }
-  </style>
+  <link rel="stylesheet" href="shinbun.css">
 </head>
-<body>
-<header>
+<body class="home">
+<header class="home-header">
   <div class="site-name">しんぶん</div>
   <div class="site-name-en">Shinbun</div>
   <div class="tagline">Daily Japanese reading practice</div>
+  <nav class="home-nav" aria-label="サイト">
+    <a href="practice/">手書き練習 / Handwriting practice</a>
+    <a href="archive.html">バックナンバー</a>
+  </nav>
 </header>
 <div class="content">
   <div class="section-label">📰 日刊紙 — Daily Newspaper</div>
-  
-  <a class="card today" href="/shinbun/2026-06-29.html">
+  <a class="card today" href="2026-11-29.html">
     <div class="card-inner">
       <div class="card-icon">📅</div>
       <div class="card-text">
-        <div class="card-title">2026年6月29日（月曜日）<span class="today-badge">Today</span></div>
+        <div class="card-title">2026年11月29日（日）<span class="today-badge">Today</span></div>
+        <div class="card-sub">労働年金省、サイバー攻撃後も一部サービス停止　人員を追加配置</div>
+      </div>
+      <div class="card-arrow">›</div>
+    </div>
+  </a>
+  <a class="card" href="2026-06-29.html">
+    <div class="card-inner">
+      <div class="card-icon">📰</div>
+      <div class="card-text">
+        <div class="card-title">2026年6月29日（月曜日）</div>
         <div class="card-sub">バーナム氏、地方分権を公約　首相選で初の大型演説</div>
       </div>
       <div class="card-arrow">›</div>
     </div>
   </a>
-  <a class="card" href="/shinbun/2026-06-28.html">
+  <a class="card" href="2026-06-28.html">
     <div class="card-inner">
       <div class="card-icon">📰</div>
       <div class="card-text">
@@ -63,7 +48,7 @@
       <div class="card-arrow">›</div>
     </div>
   </a>
-  <a class="card" href="/shinbun/2026-06-27.html">
+  <a class="card" href="2026-06-27.html">
     <div class="card-inner">
       <div class="card-icon">📰</div>
       <div class="card-text">
@@ -73,7 +58,7 @@
       <div class="card-arrow">›</div>
     </div>
   </a>
-  <a class="card" href="/shinbun/2026-06-26.html">
+  <a class="card" href="2026-06-26.html">
     <div class="card-inner">
       <div class="card-icon">📰</div>
       <div class="card-text">
@@ -83,7 +68,7 @@
       <div class="card-arrow">›</div>
     </div>
   </a>
-  <a class="card" href="/shinbun/2026-06-25.html">
+  <a class="card" href="2026-06-25.html">
     <div class="card-inner">
       <div class="card-icon">📰</div>
       <div class="card-text">
@@ -93,7 +78,7 @@
       <div class="card-arrow">›</div>
     </div>
   </a>
-  <a class="card" href="/shinbun/archive.html">
+  <a class="card" href="archive.html">
     <div class="card-inner">
       <div class="card-icon">🗂</div>
       <div class="card-text">
@@ -103,8 +88,21 @@
       <div class="card-arrow">›</div>
     </div>
   </a>
+
+  <div class="section-label">✍️ 練習 — Practice</div>
+  <a class="card practice" href="practice/">
+    <div class="card-inner">
+      <div class="card-icon">書</div>
+      <div class="card-text">
+        <div class="card-title">手書き練習</div>
+        <div class="card-sub">Handwriting practice · hiragana, katakana and kanji</div>
+      </div>
+      <div class="card-arrow">›</div>
+    </div>
+  </a>
+
   <div class="section-label">📖 文学 — Literature</div>
-  <a class="card karamazov" href="/shinbun/karamazov/index.html">
+  <a class="card karamazov" href="https://mandelmonkey.github.io/shinbun/karamazov/index.html">
     <div class="card-inner">
       <div class="card-icon">🕯</div>
       <div class="card-text">
@@ -114,7 +112,7 @@
       <div class="card-arrow">›</div>
     </div>
   </a>
-  <a class="card sailor" href="/shinbun/sailor/index.html">
+  <a class="card sailor" href="https://mandelmonkey.github.io/shinbun/sailor/index.html">
     <div class="card-inner">
       <div class="card-icon">⚓</div>
       <div class="card-text">
@@ -125,7 +123,7 @@
     </div>
   </a>
   <div class="section-label">🎸 音楽 — Music</div>
-  <a class="card music" href="/shinbun/music_trainer.html">
+  <a class="card music" href="https://mandelmonkey.github.io/shinbun/music_trainer.html">
     <div class="card-inner">
       <div class="card-icon">🎼</div>
       <div class="card-text">
@@ -135,7 +133,8 @@
       <div class="card-arrow">›</div>
     </div>
   </a>
+
 </div>
-<footer>しんぶん · updated daily · 2026-06-29</footer>
+<footer>しんぶん · updated daily · 2026-11-29</footer>
 </body>
 </html>
