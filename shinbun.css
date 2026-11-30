@@ -216,8 +216,34 @@ ruby rt { font-size: 0.5em; color: #666; word-break: keep-all; white-space: nowr
   margin-bottom: 4px;
 }
 .dict-reading { color: #888; font-size: 0.95rem; font-style: italic; margin-bottom: 8px; }
-.dict-meaning { color: #2a5a8b; font-size: 1.05rem; margin-bottom: 16px; font-family: 'Georgia', 'Hiragino Mincho ProN', serif; }
+.dict-meaning { color: #2a5a8b; font-size: 1.05rem; margin-bottom: 10px; font-family: 'Georgia', 'Hiragino Mincho ProN', serif; }
 .dict-placeholder { color: #888; font-size: 0.9rem; font-style: italic; }
+.dict-example {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  background: #fffdf7;
+  border-left: 3px solid #2a5a8b;
+}
+.dict-example .dict-subhead { margin-top: 0; }
+.dict-example-ja {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 4px;
+  color: #1a1a1a;
+}
+.dict-example-reading {
+  color: #888;
+  font-size: 0.88rem;
+  font-style: italic;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+.dict-example-en {
+  color: #333;
+  font-size: 0.95rem;
+  font-family: 'Georgia', 'Hiragino Mincho ProN', serif;
+  line-height: 1.55;
+}
 .dict-subhead {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
